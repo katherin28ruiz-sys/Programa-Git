@@ -1,0 +1,16 @@
+EVIDENCIA SENA: GA7-220501096-AA3-EV01
+
+Contenido:
+- Código Java con Spring Boot.
+- Modelos de inmuebles, usuarios y contratos.
+- Controladores REST.
+- Interfaz web HTML, CSS y JavaScript.
+- Pruebas unitarias básicas.
+- README con instrucciones.
+- Archivo de enlace al repositorio.
+
+Antes de entregar:
+1. Si puedes ejecutar Java y Maven, inicia el proyecto y verifica la página.
+2. Sube el contenido al repositorio de GitHub indicado en ENLACE_REPOSITORIO.txt.
+3. Comprueba que el enlace abra el repositorio y que los archivos estén publicados.
+4. Comprime la carpeta con el nombre solicitado por el SENA.

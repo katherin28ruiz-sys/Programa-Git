@@ -1,0 +1,12 @@
+/* Estilos básicos y adaptables para la interfaz del proyecto. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f3f5f8; color: #243044; }
+header { padding: 28px 18px; background: #163b66; color: white; text-align: center; }
+header h1 { margin: 0 0 8px; }
+main { width: min(900px, 92%); margin: 28px auto; display: grid; gap: 18px; }
+.panel { background: white; border-radius: 10px; padding: 22px; box-shadow: 0 2px 8px #00000012; }
+button { background: #1769aa; color: white; border: 0; border-radius: 6px; padding: 11px 16px; cursor: pointer; }
+button:hover { background: #0e4e83; }
+li { margin: 9px 0; overflow-wrap: anywhere; }
+footer { padding: 18px; text-align: center; color: #586579; }
+code { background: #eef2f7; padding: 2px 5px; border-radius: 4px; }

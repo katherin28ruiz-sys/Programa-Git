@@ -1,0 +1,8 @@
+Evidencia: GA7-220501096-AA3-EV01
+Proyecto: Arrendamientos Don Juan
+
+Repositorio GitHub usado previamente para la evidencia de Git:
+https://github.com/katherin28ruiz-sys/Programa-Git
+
+IMPORTANTE:
+Antes de entregar, verifica que el código de esta carpeta esté cargado en el repositorio. Si el instructor espera un repositorio exclusivo para este proyecto, crea uno nuevo en GitHub y reemplaza este enlace por la URL correcta.

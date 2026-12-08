@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arrendamientos Don Juan</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header><h1>Arrendamientos Don Juan</h1><p>Gestión básica de inmuebles, usuarios y contratos</p></header>
+  <main>
+    <section class="panel">
+      <h2>Inmuebles registrados</h2>
+      <p>Consulta los inmuebles disponibles mediante el servicio Java.</p>
+      <button id="cargar">Consultar inmuebles</button>
+      <ul id="inmuebles"><li>Selecciona “Consultar inmuebles” para cargar los datos.</li></ul>
+    </section>
+    <section class="panel">
+      <h2>Servicios del módulo</h2>
+      <ul>
+        <li><code>GET /api/inmuebles</code> — consultar inmuebles.</li>
+        <li><code>POST /api/inmuebles</code> — registrar un inmueble.</li>
+        <li><code>GET /api/usuarios</code> — consultar usuarios.</li>
+        <li><code>POST /api/usuarios</code> — registrar un usuario.</li>
+        <li><code>GET /api/contratos</code> — consultar contratos.</li>
+        <li><code>POST /api/contratos</code> — registrar un contrato.</li>
+      </ul>
+    </section>
+  </main>
+  <footer>Proyecto académico SENA · GA7-220501096-AA3-EV01</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
